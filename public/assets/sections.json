@@ -28,7 +28,7 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3",
      "liveLabel": "Edit on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-11-28",
+     "asOf": "2026-11-29",
      "through": "2026-11-27"
     },
     {
@@ -51,7 +51,7 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3#service",
      "liveLabel": "Open on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-11-28",
+     "asOf": "2026-11-29",
      "through": "2026-11-27"
     }
    ]
@@ -131,5 +131,5 @@
    ]
   }
  ],
- "builtAt": "2026-11-28T11:39Z"
+ "builtAt": "2026-11-29T11:39Z"
 }

@@ -1,6 +1,20 @@
 {
-  "at": "2026-11-28T06:39:45-05:00",
-  "review": {"ok": true, "through": "2026-11-27", "note": "Exported 10 collections (comments empty); snapshot 2026-11-28, actuals through 2026-11-27, last scorecard week 2026-11-16."},
-  "creative": {"ok": true, "through": "2026-11-23", "note": "Creative dashboard copied, links rewritten in 26 pages."},
-  "cashflow": {"ok": true, "sheet": "1nhh26rHhuckvfrJTr6W6gro-V-4PCf2fFfFhnQKH5Io", "edited": "2026-11-27", "changed": true, "note": "Imported newest Holdco_CashFlow_Model sheet (Oct 2026 Jun 2027, edited 2026-11-27, 11 tabs); 40 weeks, lowest closing cash 564,626 in W7'27."}
+  "at": "2026-11-29T06:39:42-05:00",
+  "review": {
+    "ok": true,
+    "through": "2026-11-27",
+    "note": "Exported 10 collections (comments empty) from the review page; snapshot 2026-11-29, actuals through 2026-11-27 because the review's own daily pacing update last ran 2026-11-28 and has not yet added 2026-11-28; last scorecard week 2026-11-16."
+  },
+  "creative": {
+    "ok": true,
+    "through": "2026-11-23",
+    "note": "Creative dashboard copied from the repo's latest commit (2026-11-23); links rewritten in 26 pages; the dashboard repo has not been rebuilt since 2026-11-23."
+  },
+  "cashflow": {
+    "ok": true,
+    "sheet": "1nhh26rHhuckvfrJTr6W6gro-V-4PCf2fFfFhnQKH5Io",
+    "edited": "2026-11-27",
+    "changed": false,
+    "note": "Newest Drive sheet 'Holdco_CashFlow_Model_Oct 2026 Jun 2027' last modified 2026-11-27 17:46 Toronto, same id and date as sources/cashflow/source.json, so the model was not re-imported; 40 weeks, lowest closing cash 564,626 in W7'27."
+  }
 }
