@@ -28,7 +28,7 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3",
      "liveLabel": "Edit on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-11-29",
+     "asOf": "2026-11-30",
      "through": "2026-11-27"
     },
     {
@@ -40,7 +40,7 @@
      "live": "https://docs.google.com/spreadsheets/d/1nhh26rHhuckvfrJTr6W6gro-V-4PCf2fFfFhnQKH5Io/edit",
      "liveLabel": "Open the Google Sheet",
      "kind": "Model export",
-     "asOf": "2026-11-28"
+     "asOf": "2026-11-30"
     },
     {
      "id": "service",
@@ -51,7 +51,7 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3#service",
      "liveLabel": "Open on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-11-29",
+     "asOf": "2026-11-30",
      "through": "2026-11-27"
     }
    ]
@@ -131,5 +131,5 @@
    ]
   }
  ],
- "builtAt": "2026-11-29T11:39Z"
+ "builtAt": "2026-11-30T11:40Z"
 }
