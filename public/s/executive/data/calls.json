@@ -1,5 +1,85 @@
 [
  {
+  "id": "01M8EYA8AA5N5BFPXKA1GD1SHT",
+  "kind": "morning",
+  "kindLabel": "Morning Brief",
+  "title": "Morning Brief",
+  "at": "2026-12-01T16:30:00.000Z",
+  "date": "2026-12-01",
+  "minutes": 88,
+  "speakers": [
+   "Brandon",
+   "Youssef"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M8EYA8AA5N5BFPXKA1GD1SHT",
+  "summary": "Cash risk dominated: if rebuild rates slip from 60/47/17 to 50/40/15 the plan needs about 840,000 of borrowing, and a further 0.1 drop in new-customer ROAS could push that to 5 million, so spend must be tied to explicit daily limits and an agreed new-customer ROAS. The new offer converts at least 25% better at the same front-end RPV and now takes 90% of Meta traffic, split between PDP and presales for about three weeks. Hascap will launch on Shopify, and the Avia launch waits on a new business manager expected around December 4.",
+  "points": [
+   "Video editor transition after 10 editors were offboarded, with output reset to fewer editors at higher weekly volume",
+   "Daily spend tracker rebuilt with borrowing scenarios; AppLovin now takes about 15% of spend and lifts blended new-customer ROAS",
+   "Meta test restarted: 90% new offer (PDP versus presales), 10% control, Meta target about 0.8 new-customer ROAS",
+   "Product-market fit and delivery formats (soft gel, gummies) as the long-term growth lever, with spot testing of supplier products",
+   "Shopify versus Checkout Champ, and Skio versus Loop for subscriptions",
+   "Avia creative agency sending Spanish videos and assets without paid usage rights",
+   "Operations leader hiring and a ClickUp breach from a reused password",
+   "School plan: two-part recorded curriculum with later unlock, Discord community, about 299 price"
+  ],
+  "decisions": [
+   "Damian gets clear daily spend limits and an acceptable new-customer ROAS",
+   "Run the new-offer PDP versus presales test on Meta for about three weeks before choosing",
+   "Launch Hascap on Shopify; no six-month Shopify versus Checkout Champ split test",
+   "Prioritise English-language UGC with proper usage rights for Avia",
+   "Tighten passwords, access reviews and offboarding after the ClickUp breach",
+   "Launch the School as recorded content in two parts plus a Discord community"
+  ],
+  "tasksImported": [
+   {
+    "title": "Agree daily spend limits and the acceptable new-customer ROAS with Damian",
+    "owner": "Youssef",
+    "due": "2026-12-02"
+   },
+   {
+    "title": "Buy an additional Avia business manager, paying by crypto if faster",
+    "owner": "Brandon",
+    "due": "2026-12-04"
+   },
+   {
+    "title": "Set up strict offboarding, access reviews and password management",
+    "owner": "Brandon",
+    "due": "2026-12-08"
+   },
+   {
+    "title": "Get the Avia UGC agency to deliver English videos with paid usage rights",
+    "owner": "Brandon",
+    "due": "2026-12-08"
+   },
+   {
+    "title": "Run the 3-week Meta new-offer test (PDP vs presales, 10% control) and pick the winner",
+    "owner": "Youssef",
+    "due": "2026-12-22"
+   },
+   {
+    "title": "Call Darren and decide whether he fits a longer-term CRO or growth role",
+    "owner": "Youssef",
+    "due": "2026-12-08"
+   },
+   {
+    "title": "Record the remaining School videos",
+    "owner": "Youssef",
+    "due": "2026-12-08"
+   },
+   {
+    "title": "Send the School invitations and seed the Discord community with first members",
+    "owner": "Brandon",
+    "due": "2026-12-08"
+   },
+   {
+    "title": "Add a direct upload path for ready-cut reels in the editing workflow",
+    "owner": "Youssef",
+    "due": "2026-12-08"
+   }
+  ]
+ },
+ {
   "id": "01M7MWQGGX89MF6PTTPMMP9SE6",
   "kind": "morning",
   "kindLabel": "Morning Brief",
