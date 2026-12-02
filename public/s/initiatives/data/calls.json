@@ -1,5 +1,71 @@
 [
  {
+  "id": "01M8EYA8B3YKQQDTPRYZD2J3VN",
+  "kind": "performance",
+  "kindLabel": "Performance Call",
+  "title": "Peformance Team // Recap",
+  "at": "2026-12-02T17:30:00.000Z",
+  "date": "2026-12-02",
+  "minutes": 50,
+  "speakers": [
+   "Brandon",
+   "Damian",
+   "Youssef"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M8EYA8B3YKQQDTPRYZD2J3VN",
+  "summary": "Meta held broadly steady through Black Friday with NC ROAS improving over the last two days, and BF becomes the single main Meta campaign after CH and BP were turned off; budgets now change only after two or three consistent days. AppLovin scaled on re-edited winners with new-customer conversion above 10 percent, so uploads pause while 50 to 60 new videos optimise. A daily spend tracker now ties spend to revenue targets of 4.3M in December, 6M in January and 7.5M in February, against a 0.77 NC ROAS target where a 0.10 shortfall could mean 2.4M of extra borrowing.",
+  "points": [
+   "Meta NC ROAS dipped slightly over seven days but improved on the last two; overall ROAS rose over Black Friday",
+   "AppLovin scaled on re-edited historical winners; a slight dip followed adding 50 to 60 videos in one day",
+   "A combined creative strategist and video editor will make short-form AppLovin variations from winners",
+   "New Meta campaigns only when a scaled campaign has many creatives getting no delivery",
+   "Hascap NC ROAS is understated because existing cacao customers are counted as new after seeing Hascap ads",
+   "Hascap kidney and oxidative-stress campaigns at about 300 to 500 a day, with broader angles kept in one campaign",
+   "New Business Manager expected around December 4 after a new ad account was restricted when a card was added",
+   "Product-specific pages and automated product-level reporting proposed to separate Hascap from cacao"
+  ],
+  "decisions": [
+   "BF is the consolidated main Meta campaign; CH and BP are off and Blood Flow stays on for now",
+   "Change budgets only after two or three consistent days at the NC ROAS target",
+   "Let current AppLovin creatives optimise instead of adding new ones daily",
+   "Keep early Hascap creatives live two to five days and spend about 1,000 to 1,500 a day to find product-market fit",
+   "Judge Hascap on approximate Meta ROAS until attribution is fixed",
+   "Spend rises only when performance is above the daily NC ROAS target in the tracker"
+  ],
+  "tasksImported": [
+   {
+    "title": "Create a Hascap kidney campaign at about $500 a day and an oxidative-stress campaign with more videos",
+    "owner": "Damian",
+    "due": "2026-12-09"
+   },
+   {
+    "title": "Add a bottom-of-funnel static creative to the Hascap tests",
+    "owner": "Damian",
+    "due": "2026-12-09"
+   },
+   {
+    "title": "Relaunch historical winners into the BF campaign as the main Meta campaign",
+    "owner": "Damian",
+    "due": "2026-12-09"
+   },
+   {
+    "title": "Propose an automated tracker splitting orders by product, offer, new and recurring customer",
+    "owner": "Damian",
+    "due": "2026-12-09"
+   },
+   {
+    "title": "Find out why Meta credits existing-customer purchases to Hascap ads",
+    "owner": "Brandon",
+    "due": "2026-12-09"
+   },
+   {
+    "title": "Send the new product-specific Facebook pages to Damian once the new Business Manager is ready",
+    "owner": "Brandon",
+    "due": "2026-12-04"
+   }
+  ]
+ },
+ {
   "id": "01M8A00CWMZP5GQFVSSS7HDZSW",
   "kind": "performance",
   "kindLabel": "Performance Call",
