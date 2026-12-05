@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-04T06:39:27-05:00",
-  "review": {"ok": true, "through": "2026-12-03", "note": "Exported all review collections (comments was empty) and synced snapshot 2026-12-04; actuals run through 2026-12-03, last scorecard week 2026-11-23."},
-  "creative": {"ok": true, "through": "2026-12-04", "note": "Copied the creative dashboard and rewrote links in 27 pages."},
-  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-02", "changed": false, "note": "Newest sheet 'Holdco_CashFlow_Model v2 - Lifetimely cohorts + June targets' last edited 2026-12-02 (Toronto) matches sources/cashflow/source.json, so the model was not re-imported; 40 weeks, lowest closing cash 629,320 in W40. add_repo tool was unavailable; plain git clones worked."}
+  "at": "2026-12-05T06:39:27-05:00",
+  "review": {"ok": true, "through": "2026-12-04", "note": "Export of 10 collections from the review page succeeded; snapshot 2026-12-05, actuals through 2026-12-04, last scorecard week 2026-11-23."},
+  "creative": {"ok": true, "through": "2026-12-04", "note": "Creative dashboard copied, links rewritten in 27 pages, data as of 2026-12-04."},
+  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-04", "changed": true, "note": "Sheet edited 2026-12-04 (was 2026-12-02); imported 14 tabs, 40 weeks, lowest closing cash 629,320 in W40."}
 }
