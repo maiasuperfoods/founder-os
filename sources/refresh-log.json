@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-05T06:39:27-05:00",
-  "review": {"ok": true, "through": "2026-12-04", "note": "Export of 10 collections from the review page succeeded; snapshot 2026-12-05, actuals through 2026-12-04, last scorecard week 2026-11-23."},
-  "creative": {"ok": true, "through": "2026-12-04", "note": "Creative dashboard copied, links rewritten in 27 pages, data as of 2026-12-04."},
-  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-04", "changed": true, "note": "Sheet edited 2026-12-04 (was 2026-12-02); imported 14 tabs, 40 weeks, lowest closing cash 629,320 in W40."}
+  "at": "2026-12-06T06:39:10-05:00",
+  "review": {"ok": true, "through": "2026-12-05", "note": "Export of 10 collections from the review page succeeded (comments empty); snapshot 2026-12-06, actuals through 2026-12-05, last scorecard week 2026-11-23."},
+  "creative": {"ok": true, "through": "2026-12-05", "note": "Creative dashboard copied, links rewritten in 29 pages, data as of 2026-12-05."},
+  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-04", "changed": false, "note": "Newest sheet 'Holdco_CashFlow_Model v2 - Lifetimely cohorts + June targets' still last edited 2026-12-04; previous import kept (40 weeks, lowest closing cash 629,320 in W40). add_repo tool was unavailable this run; clones succeeded without it."}
 }
