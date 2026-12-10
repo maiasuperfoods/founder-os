@@ -1,5 +1,185 @@
 [
  {
+  "id": "01M9E47M8R6A2YCKT1RCG9GF0Z",
+  "kind": "morning",
+  "kindLabel": "Morning Brief",
+  "title": "Morning Brief",
+  "at": "2026-12-09T19:24:38.000Z",
+  "date": "2026-12-09",
+  "minutes": 32,
+  "speakers": [
+   "Brandon",
+   "Youssef"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M9E47M8R6A2YCKT1RCG9GF0Z",
+  "summary": "The founders settled on a hybrid setup: Checkout Champ runs acquisition funnels and upsells, while Shopify with Loop handles retention, international orders and market tests, and Haskap starts without upsells. Only Maia Cacao and Narrow sell internationally until stock reaches Best Fulfill, which quotes 6 to 12 day delivery, with E Com Flow as fallback. Ad infrastructure stays fragile, with 4 of 10 Meta profiles unusable, and hiring now favours one Head of Growth before a lower-cost CRO and landing-page hire.",
+  "points": [
+   "Lower front-end AOV with a back-end upsell; Avia upsell take rate of about 8 to 10 percent seen as weak data",
+   "Hybrid Checkout Champ and Shopify model, with Loop flows for skips and customer service",
+   "Best Fulfill test with 200 Natto units versus sending stock right away to save about 20 percent on shipping",
+   "Haskap plus glutathione packaging felt too weak; a more serious, science-based look preferred, like Cortisol Control",
+   "Haskap campaign hard to find after an ad account restriction; ads launched through the in-house Vercel tool instead of Ads Manager",
+   "4 of 10 Meta profiles lost; proxies swapped, BM2 running, BM3 and BM4 still warming; new account capped near 698 a day",
+   "Head of Growth across Meta, Google Ads and AppLovin, with a CRO landing-page hire later; recruits asking 11K a month",
+   "Jelly-stick supplier call, ASAP packaging, and the School as recorded content sold through the Inner Circle"
+  ],
+  "decisions": [
+   "Use Checkout Champ for acquisition and upsells and Shopify with Loop for retention and international",
+   "Test Haskap on Checkout Champ without upsells and add them only if it scales",
+   "Sell only Maia Cacao and Narrow internationally until stock is at Best Fulfill; send stock now with E Com Flow as fallback",
+   "Move Haskap packaging to a more scientific look, with GLUTATHIONE in capitals",
+   "Hire a Head of Growth first and a focused, lower-cost CRO landing-page person later",
+   "Remove the pay range from the CRO job post"
+  ],
+  "tasksImported": [
+   {
+    "title": "Sync the new Shopify SKUs and set US versus international availability so the store can go live",
+    "owner": "Youssef",
+    "due": "2026-12-16"
+   },
+   {
+    "title": "Write the SOP for proxies, profile warming and backup business managers",
+    "owner": "Youssef",
+    "due": "2026-12-16"
+   },
+   {
+    "title": "Add the missing ads to the Haskap campaign and get the new ad account spending",
+    "owner": "Brandon",
+    "due": "2026-12-09"
+   },
+   {
+    "title": "Upload the new Maro boards, Reels and long-form ads to the new ad account",
+    "owner": "Brandon",
+    "due": "2026-12-16"
+   },
+   {
+    "title": "Finalise the Haskap packaging with a more scientific look and GLUTATHIONE in capitals",
+    "owner": "Brandon",
+    "due": "2026-12-16"
+   },
+   {
+    "title": "Remove the pay range from the CRO job post and focus recruiting on a Head of Growth",
+    "owner": "Youssef",
+    "due": "2026-12-11"
+   },
+   {
+    "title": "Agree jelly-stick samples and pricing with the 4XL supplier",
+    "owner": "Brandon",
+    "due": "2026-12-16"
+   },
+   {
+    "title": "Send Brandon the new ASAP packaging",
+    "owner": "Youssef",
+    "due": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "01M9B9NW9KASQYSQ75F7FYX5Y5",
+  "kind": "morning",
+  "kindLabel": "Morning Brief",
+  "title": "Morning Brief",
+  "at": "2026-12-08T17:02:04.000Z",
+  "date": "2026-12-08",
+  "minutes": 41,
+  "speakers": [
+   "Youssef",
+   "Brandon"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M9B9NW9KASQYSQ75F7FYX5Y5",
+  "summary": "The founders reaffirmed the goal of 15M a month in revenue and 3M a month in operating profit by June, and agreed that scaling restarts only once Ad Revival accounts, backup banking and media-buying cover are sorted. They chose to sell the roughly 5,000 cacao units abroad through a simple Shopify offer without upsells, after testing Best Fulfill delivery, and to weigh an 8,000 square foot Lakewood, New Jersey warehouse at about 13 dollars per square foot.",
+  "points": [
+   "Ad Revival access and extra ad accounts for Avia and Haskap still block renewed scaling",
+   "Backup banking with Chase for Maia and Avia, and a second merchant account to compare authorisation rates with Adyen",
+   "Media buying cover while the main media buyer is unavailable; Ads Manager access works but post IDs are a problem",
+   "Loop install, Cacao presales and one-time-purchase offers as competitors move away from subscriptions",
+   "AI operating system: competitor, advertorial and funnel discovery plus a Checkout Champ assistant, reusable across brands",
+   "School materials nearly done; videos to record and first community members to bring in",
+   "International cacao demand from the UK, Canada, Australia, New Zealand and the UAE, limited by Checkout Champ country settings",
+   "Lakewood, New Jersey 3PL run through a new US LLC, and a 50,000 unit cacao run in 120 gram bags"
+  ],
+  "decisions": [
+   "Launch worldwide cacao as a simple Shopify offer with no upsells or Loop at first",
+   "Test Best Fulfill delivery times before sending more cacao and CoQ10",
+   "Bring Cacao presales back into testing alongside product pages",
+   "Finish the Loop install as a one-time foundation task",
+   "Build an internal AI system for research and creative to reduce reliance on Ad Revival and single specialists",
+   "Finish the School videos and seed the community with known contacts"
+  ],
+  "tasksImported": [
+   {
+    "title": "Get Ad Revival to provide the extra ad accounts for Avia and Haskap",
+    "owner": "Brandon",
+    "due": "2026-12-11"
+   },
+   {
+    "title": "Resolve the PayPal and Avia form issues",
+    "owner": "Brandon",
+    "due": "2026-12-11"
+   },
+   {
+    "title": "Set up backup banking and card support with Chase for Maia and Avia",
+    "owner": "Brandon",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Run campaigns through Ads Manager while the media buyer is out and solve the post ID issue",
+    "owner": "Brandon",
+    "due": "2026-12-11"
+   },
+   {
+    "title": "Complete the Loop installation",
+    "owner": "Youssef",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Launch and test Cacao presales",
+    "owner": "Youssef",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Launch the simple worldwide Cacao Shopify offer for the UK, Canada, Australia and New Zealand",
+    "owner": "Youssef",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Test Best Fulfill delivery times before sending more cacao and CoQ10",
+    "owner": "Brandon",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Plan a higher-AOV Cacao offer test with 120 gram bags and quantity choice",
+    "owner": "Brandon",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Arrange production and shipment for the 50,000 unit cacao run",
+    "owner": "Brandon",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Decide on the Lakewood, New Jersey warehouse and set up the US LLC for the 3PL",
+    "owner": "Brandon",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Build the Checkout Champ assistant for page conversion, AOV and trend analysis",
+    "owner": "Youssef",
+    "due": "2026-12-15"
+   },
+   {
+    "title": "Record and post long-form content and Reels this week",
+    "owner": "Brandon",
+    "due": "2026-12-13"
+   },
+   {
+    "title": "Compare a second merchant account's authorisation rates against Adyen",
+    "owner": "Brandon",
+    "due": "2026-12-15"
+   }
+  ]
+ },
+ {
   "id": "01M8EYA8AA5N5BFPXKA1GD1SHT",
   "kind": "morning",
   "kindLabel": "Morning Brief",
