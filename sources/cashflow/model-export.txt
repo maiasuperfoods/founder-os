@@ -677,16 +677,16 @@ Scale only if the sustained room exceeds ($/day),"$5,000",,,Below this the statu
 Deepest cash dip from $1 of extra cacao spend (one day only),$1.21,,,From the helper curve in columns AX-BC.
 
 Today
-Date,"Dec 5, 2026",,,Before the plan start date this shows the start date.
+Date,"Dec 12, 2026",,,Before the plan start date this shows the start date.
 Spend status,Room to scale
-Planned cacao spend today,"$62,000"
-Planned Haskap spend today,"$1,400"
-Planned AVIA spend today,"$1,000"
-"Max cacao daily spend, sustained from today (cash-safe)","$110,137",,,"Holds cash above the buffer through Jun 30 if kept every day from today, at the NC ROAS target."
-"Max total daily spend, sustained from today (cash-safe)","$112,537",,,"Haskap and AVIA at plan, extra room on cacao."
-Extra cacao spend possible today only,"$655,881",,,"A one-day push on top of plan, with spend back at plan tomorrow."
-Lowest projected cash from today on,"$943,987"
-Date of lowest projected cash,"Dec 5, 2026"
+Planned cacao spend today,"$65,600"
+Planned Haskap spend today,"$4,600"
+Planned AVIA spend today,"$2,800"
+"Max cacao daily spend, sustained from today (cash-safe)","$117,176",,,"Holds cash above the buffer through Jun 30 if kept every day from today, at the NC ROAS target."
+"Max total daily spend, sustained from today (cash-safe)","$124,576",,,"Haskap and AVIA at plan, extra room on cacao."
+Extra cacao spend possible today only,"$672,530",,,"A one-day push on top of plan, with spend back at plan tomorrow."
+Lowest projected cash from today on,"$964,141"
+Date of lowest projected cash,"Dec 21, 2026"
 
 
 Date,Day,Model week,Month # (1 = Oct-26),Row type,Cacao: plan spend (tab 2 row 22),Cacao: override spend,Cacao: spend used,Cacao: new-customer revenue,Cacao: new customers,"Cacao: rebill orders, Oct+ cohorts","Cacao: rebill orders, pre-Oct cohorts",Cacao: rebill revenue,Cacao: total revenue,Haskap: plan spend (tab 2),Haskap: override spend,Haskap: spend used,Haskap: new-customer revenue,Haskap: new customers,Haskap: rebill orders,Haskap: total revenue,AVIA: plan spend (tab 2),AVIA: override spend,AVIA: spend used,AVIA: new-customer revenue,AVIA: new customers,AVIA: rebill orders,AVIA: total revenue,Total ad spend,Total revenue,Net receipts (after refunds + processing),PayPal reserve held,Payouts received,Unpaid card balance (capped),Ad spend paid in cash,Fulfillment,Opex (fixed + strategists + 5% of spend),Inventory PO payments (tab 6),Net cash flow,Closing cash,Lowest cash from this day on,Date of lowest cash,Headroom above buffer,"Extra cacao spend possible, this day only","Change to cacao daily spend possible, sustained from this day",Max cacao daily spend (cash-safe),Max total daily spend (cash-safe),Spend status,,Helper: days after $1 of cacao spend,Revenue from that $1,Fulfillment + COGS from that $1,Net cash that day,"Cash position, one-time $1","Cash position, $1/day sustained",Helper: cacao rebills from cycle 3 on (Oct+ cohorts),Helper: Haskap rebills from cycle 3 on,Helper: AVIA rebills from cycle 3 on,Amazon net contribution (7.5% of total revenue; tab 1 row 83)
