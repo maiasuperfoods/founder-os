@@ -1,5 +1,79 @@
 [
  {
+  "id": "01M9C697NQYDMMC5VC3NDDSK65",
+  "kind": "morning",
+  "kindLabel": "Morning Brief",
+  "title": "Morning Brief",
+  "at": "2026-12-16T16:30:00.000Z",
+  "date": "2026-12-16",
+  "minutes": 57,
+  "speakers": [
+   "Youssef",
+   "Brandon"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M9C697NQYDMMC5VC3NDDSK65",
+  "summary": "Meta sat at 1.05 ROAS and 0.48 NC ROAS for the day, and the founders want a clear tolerance for weaker NC ROAS before scaling Meta beyond about $3K a day, while Google runs at 1.8 to 1.9 ROAS and TikTok at 1.93 yesterday and 1.63 over seven days. Haskap packaging will be simplified to look more scientific and show 3,000 mg clearly, and 74 AI-assisted briefs are ready for editors at about 24 per editor a week. Hiring now puts a fractional CFO first, with financing likely needed before expensive senior growth hires.",
+  "points": [
+   "Meta at 1.05 ROAS and 0.48 NC ROAS; missing exclusions and customer classification distort NC ROAS",
+   "Google agency at 1.8 to 1.9 ROAS but raising budgets only $50 a day on about $2K daily spend",
+   "TikTok at 1.93 ROAS yesterday and 1.63 over seven days, with possible Amazon spillover",
+   "Haskap packaging seen as too busy and not scientific enough; ebook to become more technical",
+   "New site is a custom editable Shopify theme to support SEO, as organic home-page sales grow",
+   "74 briefs ready; about 24 per editor a week and five to six finished videos to review daily",
+   "Approach, Falcon and other managed ad-account providers compared on top-ups and business-manager strength",
+   "The $4,700 accounting invoice needs a clearer breakdown"
+  ],
+  "decisions": [
+   "Scale Meta more aggressively and accept weaker NC ROAS for a period, with a defined tolerance",
+   "Simplify the Haskap packaging, keep the brand pattern and make the 3,000 mg dose prominent",
+   "Hiring order: fractional CFO, head of retention, head of growth plus a media buyer, then CEO",
+   "Hold expensive senior hires until financing and the US structure are in place",
+   "Send finished briefs to Felix, Cole and Charles"
+  ],
+  "tasksImported": [
+   {
+    "title": "Finalise the AI-assisted briefs in ClickUp and send them to Felix, Cole and Charles",
+    "owner": "Youssef",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Ask Falcon whether it can supply top-up ad accounts with a strong business manager",
+    "owner": "Brandon",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Set the temporary NC ROAS tolerance for scaling Meta beyond about $3K a day",
+    "owner": "Brandon",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Review the PGP pre-sale versus PDP data and decide where PGP traffic goes",
+    "owner": "Youssef",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Coordinate SEO optimisation of headings and page structure in the new Shopify theme",
+    "owner": "Youssef",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Start the search for a fractional CFO for tax, sales-tax remittance and cash-flow controls",
+    "owner": "Youssef",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Rewrite the Haskap ebook to be more technical and less generic",
+    "owner": "Youssef",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Request a line-by-line breakdown of the $4,700 accounting invoice",
+    "owner": "Youssef",
+    "due": "2026-12-23"
+   }
+  ]
+ },
+ {
   "id": "01M9E47M8R6A2YCKT1RCG9GF0Z",
   "kind": "morning",
   "kindLabel": "Morning Brief",

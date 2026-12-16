@@ -1,5 +1,99 @@
 [
  {
+  "id": "01M9C697NJT49ESVJCMVM9CBE1",
+  "kind": "performance",
+  "kindLabel": "Performance Call",
+  "title": "Peformance Team // Recap",
+  "at": "2026-12-16T17:30:00.000Z",
+  "date": "2026-12-16",
+  "minutes": 59,
+  "speakers": [
+   "Damian",
+   "Dusan Zvekic",
+   "Brandon",
+   "Youssef",
+   "Elissa Jabbour",
+   "Adarsha Shrestha"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M9C697NJT49ESVJCMVM9CBE1",
+  "summary": "Meta scale is slowly unlocking but CPMs stay very high, with Hascap at $600 to $1,000 and Cacao above past levels, so Hascap keeps spending at about 0.6 ROAS while new creatives are added. The Hascap kidney funnel moves from pre-sale to the kidney product page, and Avia doubles down on the proven thyroid and endocrinologist angle with five to eight of about 25 queued ads in a separate CBO. CBO scaling continues while ABO testing starts in a strong account at about $150 per ad set, judged after three days.",
+  "points": [
+   "Hascap CPMs of $600 to $1,000 and Cacao CPMs of $180 to $380, well above past levels",
+   "Triple Whale counted 12 Hascap purchases against 14 actual yesterday",
+   "Daily spend limits swing sharply, from $1,000 to $50 and back; Revival recovered from $50 to $11,000",
+   "Incremental attribution showed 98% correlation with new-customer CPA in other supplement brands",
+   "NC ROAS stays unreliable while customer exclusions are missing on the new accounts",
+   "Hascap kidney pre-sales underperform; the kidney product page is worth a fresh test",
+   "ABO gives each new ad dedicated spend and clearer feedback than CBO allocation",
+   "Editor hub can make up to 100 videos a week; three editors and about 75 briefs weekly cover current needs"
+  ],
+  "decisions": [
+   "Keep spending on Hascap while efficiency holds, and add creatives",
+   "Turn off kidney pre-sale ads, send new kidney ads to the kidney product page and old winners as post IDs to the general page",
+   "Build more Avia ads in the thyroid and endocrinologist angle before adding unrelated angles",
+   "Keep current CBO scaling and start ABO testing in a strong account with spare daily limit",
+   "Test incremental attribution on selected ad sets first",
+   "Add backup ad accounts and drop accounts with unstable limits"
+  ],
+  "tasksImported": [
+   {
+    "title": "Turn off the Hascap kidney pre-sale ads and launch new kidney ads to the kidney product page",
+    "owner": "Damian",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Relaunch the previous Hascap kidney winners as post IDs to the general product page",
+    "owner": "Damian",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Create a separate Avia CBO and launch five to eight of the 25 queued Avia ads",
+    "owner": "Damian",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Launch more main-angle campaigns to use spare daily limits, starting with Revival's $11,000",
+    "owner": "Damian",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Start an ABO test campaign in a strong account at about $150 per ad set, judged after three days",
+    "owner": "Damian",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Add backup agency ad accounts and flag or remove accounts with unstable daily limits",
+    "owner": "Brandon",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Verify Hascap purchase tracking and the pixel against actual orders",
+    "owner": "Brandon",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Add new Hascap creatives, including unaware and drama-style ads, to lower CPMs",
+    "owner": "Brandon",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Test incremental attribution on selected ad sets and report against new-customer CPA",
+    "owner": "Dusan Zvekic",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Make more Avia ad variants in the thyroid and endocrinologist angle",
+    "owner": "Elissa Jabbour",
+    "due": "2026-12-23"
+   },
+   {
+    "title": "Add customer exclusions to the new ad accounts so NC ROAS counts only new buyers",
+    "owner": "Damian",
+    "due": "2026-12-23"
+   }
+  ]
+ },
+ {
   "id": "01M914JEHHTCG0VNDW82CQZ06K",
   "kind": "performance",
   "kindLabel": "Performance Call",
