@@ -677,13 +677,13 @@ Scale only if the sustained room exceeds ($/day),"$5,000",,,Below this the statu
 Deepest cash dip from $1 of extra cacao spend (one day only),$1.21,,,From the helper curve in columns AX-BC.
 
 Today
-Date,"Dec 12, 2026",,,Before the plan start date this shows the start date.
+Date,"Dec 17, 2026",,,Before the plan start date this shows the start date.
 Spend status,Room to scale
-Planned cacao spend today,"$65,600"
-Planned Haskap spend today,"$4,600"
-Planned AVIA spend today,"$2,800"
-"Max cacao daily spend, sustained from today (cash-safe)","$117,176",,,"Holds cash above the buffer through Jun 30 if kept every day from today, at the NC ROAS target."
-"Max total daily spend, sustained from today (cash-safe)","$124,576",,,"Haskap and AVIA at plan, extra room on cacao."
+Planned cacao spend today,"$69,800"
+Planned Haskap spend today,"$7,800"
+Planned AVIA spend today,"$4,400"
+"Max cacao daily spend, sustained from today (cash-safe)","$122,253",,,"Holds cash above the buffer through Jun 30 if kept every day from today, at the NC ROAS target."
+"Max total daily spend, sustained from today (cash-safe)","$134,453",,,"Haskap and AVIA at plan, extra room on cacao."
 Extra cacao spend possible today only,"$672,530",,,"A one-day push on top of plan, with spend back at plan tomorrow."
 Lowest projected cash from today on,"$964,141"
 Date of lowest projected cash,"Dec 21, 2026"
@@ -1016,3 +1016,39 @@ NC ROAS -0.10 and rebills 50/40/15%,"$219,877","$93,104","$50,447","$5,163,667",
 
 "Recommendation: arrange a ~$3M credit line now and draw only if needed. It covers a 0.10 NC ROAS drop or rebills slipping to 45/35% (~$2.3-2.4M each). Rebills falling all the way back to the old curve needs ~$3.5M. If ROAS and rebills both deteriorate, slow the ramp instead of borrowing more."
 "Weekly triggers to draw: day-28 rebill rate on new cohorts below ~50% (Lifetimely), or cacao NC ROAS below ~0.75x at scale (Triple Whale)."
+
+## Sheet name: 15. Lead Comp
+"Lead hire compensation, Jan–Jun 2027"
+Blue = input. Yellow = input not decided yet. Black = formula. Green = link to another tab. Ad spend is the total for all three lines from tab 8.
+
+Input,Value,Note
+Media buyer base pay ($/month),"$5,000","Source: user-provided, Dec 3, 2026."
+Media buyer share of ad spend,0.3%,"Source: user-provided, Dec 3, 2026."
+Media buyer cap on total monthly pay ($/month),"$25,000","Source: user-provided, Dec 3, 2026."
+Head of Growth base pay ($/month),"$10,000","Not decided yet. Original offer, user-provided, Dec 3, 2026."
+Head of Growth share of ad spend,0.5%,"Not decided yet. Original offer, user-provided, Dec 3, 2026."
+"Ops Manager base pay, low end ($/month)","$7,000","Source: user-provided range of $7K–10K, Dec 3, 2026."
+"Ops Manager base pay, high end ($/month)","$10,000","Source: user-provided range of $7K–10K, Dec 3, 2026."
+Ops Manager quarterly bonus ($),"$15,000","Source: user-provided, Dec 3, 2026. Paid after the quarter closes."
+
+Monthly pay ($),Jan-27,Feb-27,Mar-27,Apr-27,May-27,Jun-27,Jan–Jun total
+Total ad spend,"$3,565,400","$4,016,600","$5,153,900","$6,127,800","$8,009,900","$9,900,400","$36,774,000"
+"Media buyer, before cap","$15,696","$17,050","$20,462","$23,383","$29,030","$34,701","$140,322"
+Media buyer,"$15,696","$17,050","$20,462","$23,383","$25,000","$25,000","$126,591"
+Head of Growth,"$27,827","$30,083","$35,770","$40,639","$50,050","$59,502","$243,870"
+"Ops Manager base, low end","$7,000","$7,000","$7,000","$7,000","$7,000","$7,000","$42,000"
+"Ops Manager base, high end","$10,000","$10,000","$10,000","$10,000","$10,000","$10,000","$60,000"
+Ops bonus paid this month (1 = yes),0,0,0,1,0,0
+Ops Manager bonus paid,-,-,-,"$15,000",-,-,"$15,000"
+"Total paid, low end","$50,523","$54,133","$63,231","$86,022","$82,050","$91,502","$427,461"
+"Total paid, high end","$53,523","$57,133","$66,231","$89,022","$85,050","$94,502","$445,461"
+
+Full total for Jan–Jun work ($),Low end,High end
+Media buyer,"$126,591","$126,591"
+Head of Growth,"$243,870","$243,870"
+Ops Manager base,"$42,000","$60,000"
+"Ops Manager bonuses (Q1 paid in Apr, Q2 earned by Jun and paid in Jul)","$30,000","$30,000"
+Full total,"$442,461","$460,461"
+Of which paid between Jan and Jun,"$427,461","$445,461"
+
+Monthly ad spend at which the media buyer cap is reached,"$6,666,667"
