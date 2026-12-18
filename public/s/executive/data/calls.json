@@ -1,5 +1,85 @@
 [
  {
+  "id": "01M9GF5EW7QBXVFZ398G7BNKVD",
+  "kind": "morning",
+  "kindLabel": "Morning Brief",
+  "title": "Morning Brief",
+  "at": "2026-12-17T16:30:00.000Z",
+  "date": "2026-12-17",
+  "minutes": 81,
+  "speakers": [
+   "Brandon",
+   "Youssef"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M9GF5EW7QBXVFZ398G7BNKVD",
+  "summary": "Working capital remains the main constraint on hiring and scaling: BDC has not replied, CIBC declined, and Highbeam offers roughly $3 million to $4 million with daily principal repayment. Cacao is broadly on track against the December plan, while Hascap and Avia need stronger Meta results before scaling faster. Hascap ABO testing restarted and the team will add a new ad-account provider to reduce dependence on Falcon and Top Up.",
+  "points": [
+   "Hiring an operations manager and senior growth leadership to take reactive work off the founders",
+   "Stefan as a candidate for operations and growth, Dennis as a possible creative lead, Luca as a mentor",
+   "Financing: BDC still pending, CIBC declined, Highbeam reconsidered, possible move of operations into the US LLC",
+   "Meta called the biggest blocker to December KPIs after an apparent algorithm change",
+   "Ad-account diversification: four accounts usable, one not live, provider pricing between 2% and 3%",
+   "High payment declines and weak Adyen authorisation; Shopify subscriptions not supported by the current payment setup",
+   "Hascap Berry packaging design split between the founders",
+   "Long-term scenarios of Hascap near $7M, Avia near $5M and Cacao $10M to $20M per month"
+  ],
+  "decisions": [
+   "Restart ABO testing for Hascap for more ad-level control",
+   "Add an ad-account provider other than Falcon and Top Up",
+   "Avia will run through Checkout Champ",
+   "Proceed with a workable Hascap Berry packaging design rather than keep debating",
+   "Keep early-2026 scaling conservative to protect cash, using new working capital mainly for ad spend",
+   "Sell out Hascap in the US before expanding it worldwide"
+  ],
+  "tasksImported": [
+   {
+    "title": "Meet Stefan about the operations and growth role and agree his bonus criteria",
+    "owner": "Brandon",
+    "due": "2026-12-17"
+   },
+   {
+    "title": "Follow up with BDC and decide whether to move operations into the US LLC",
+    "owner": "Brandon",
+    "due": "2026-12-24"
+   },
+   {
+    "title": "Evaluate the Highbeam working-capital line and decide whether to draw on it for ad spend",
+    "owner": "Brandon",
+    "due": "2026-12-24"
+   },
+   {
+    "title": "Resolve the ad-account and Loom access issue and send Damon the account details",
+    "owner": "Brandon",
+    "due": "2026-12-24"
+   },
+   {
+    "title": "Complete and return the Navy Native payment form",
+    "owner": "Brandon",
+    "due": "2026-12-24"
+   },
+   {
+    "title": "Re-engage Luca as a growth and company-structure mentor",
+    "owner": "Brandon",
+    "due": "2026-12-24"
+   },
+   {
+    "title": "Send Brandon the Navy Native form",
+    "owner": "Youssef",
+    "due": "2026-12-17"
+   },
+   {
+    "title": "Ask Daniel why the fifth ad account is not live and get it running",
+    "owner": "Youssef",
+    "due": "2026-12-24"
+   },
+   {
+    "title": "Choose an additional ad-account provider beyond Falcon and Top Up and tell Brandon",
+    "owner": "Youssef",
+    "due": "2026-12-24"
+   }
+  ]
+ },
+ {
   "id": "01M9C697NQYDMMC5VC3NDDSK65",
   "kind": "morning",
   "kindLabel": "Morning Brief",
