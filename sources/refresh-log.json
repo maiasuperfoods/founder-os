@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-17T06:39:38-05:00",
-  "review": {"ok": true, "through": "2026-12-16", "note": "Exported 10 collections from the review page (comments empty); snapshot 2026-12-17, actuals through 2026-12-16 (yesterday), last scorecard week 2026-12-07."},
-  "creative": {"ok": true, "through": "2026-12-16", "note": "Creative dashboard copied, links rewritten in 29 pages."},
-  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-16", "changed": true, "note": "Newest sheet (Holdco_CashFlow_Model v2 - Lifetimely cohorts + June targets) edited 2026-12-16, re-imported (15 tabs); 40 weeks, lowest closing cash 629,320 in W40."}
+  "at": "2026-12-18T06:39:42-05:00",
+  "review": {"ok": true, "through": "2026-12-17", "note": "Exported 10 collections from the review page (comments empty); snapshot 2026-12-18, actuals through 2026-12-17 (yesterday), last scorecard week 2026-12-07."},
+  "creative": {"ok": true, "through": "2026-12-18", "note": "Creative dashboard copied, links rewritten in 30 pages."},
+  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-16", "changed": false, "note": "Newest sheet (Holdco_CashFlow_Model v2 - Lifetimely cohorts + June targets) still edited 2026-12-16, same as source.json, so not re-imported; 40 weeks, lowest closing cash 629,320 in W40. add_repo tool was unavailable; clones succeeded without it."}
 }
