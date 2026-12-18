@@ -1,5 +1,95 @@
 [
  {
+  "id": "01M9JCRDCEQEP814WXAD6CNZ9C",
+  "kind": "morning",
+  "kindLabel": "Morning Brief",
+  "title": "Morning Brief",
+  "at": "2026-12-18T16:30:00.000Z",
+  "date": "2026-12-18",
+  "minutes": 51,
+  "speakers": [
+   "Youssef",
+   "Brandon"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M9JCRDCEQEP814WXAD6CNZ9C",
+  "summary": "Avia is the main focus: the founders will lead with a cortisol-detox mechanism tied to several symptoms (weight, stress, low energy, thyroid concerns, 3 a.m. wake-ups) and test one angle at a time through ABO campaigns, a quiz and presales. Competitor scripts feed an AI creative agent and a creative desk refreshed weekly, and the team wants far more tests, a landing-page owner for conversion, Stefan starting in early January and a more proactive media buyer.",
+  "points": [
+   "Long-form native ads are currently outperforming other formats",
+   "Avia mechanism-led positioning around cortisol detox, linked to several symptoms and personas",
+   "Drink Harmonia symptom quiz reviewed as the reference for an Avia quiz",
+   "Competitor study and Claude creative agent turning winning scripts into adapted hooks, scripts and briefs",
+   "Avia spend around 500 dollars a day with performance below target; ABO structure seen as recoverable",
+   "Landing-page role to own CVR, A/B tests and Checkout Champ data",
+   "Media-buyer fit for aggressive growth and possible interim cover",
+   "Recurring video-editor issues: small captions, weak hooks, unrealistic UGC, poor lip sync"
+  ],
+  "decisions": [
+   "Test one Avia angle at a time with dedicated campaigns, several stories and several funnels",
+   "Use ABO for testing many angles and funnels; CBO only for one established angle",
+   "Get the Avia quiz underway, modelled on the Drink Harmonia flow",
+   "Search for a proactive media buyer while the current buyer keeps maintenance",
+   "Send Stefan a formal offer for an early January start",
+   "Turn repeated editor feedback into one standard for all video editors"
+  ],
+  "tasksImported": [
+   {
+    "title": "Launch the Avia quiz modelled on the Drink Harmonia symptom-based quiz funnel",
+    "owner": "Youssef",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Test the Avia cortisol-detox angle in dedicated ABO campaigns across quiz, presale and PDP funnels",
+    "owner": "Youssef",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Produce more Avia ads and video for the cortisol-detox angle from adapted competitor scripts",
+    "owner": "Youssef",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Buy the Drink Harmonia product and capture its full quiz flow",
+    "owner": "Brandon",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Send Stefan the formal offer",
+    "owner": "Brandon",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Write one video-editor standard for captions, hooks, UGC realism and lip sync and send it to all editors",
+    "owner": "Youssef",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Talk to Arvin about the recurring editor-quality issues",
+    "owner": "Brandon",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Arrange interim media-buying cover with Cassandra",
+    "owner": "Youssef",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Send Brandon the creative desk artifact and charter",
+    "owner": "Youssef",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Set Peter and Thomas a target of 50 briefs each",
+    "owner": "Brandon",
+    "due": "2026-12-25"
+   },
+   {
+    "title": "Build an advertorial-scraping feed for the competitor research tool",
+    "owner": "Youssef",
+    "due": "2026-12-25"
+   }
+  ]
+ },
+ {
   "id": "01M9GF5EW7QBXVFZ398G7BNKVD",
   "kind": "morning",
   "kindLabel": "Morning Brief",

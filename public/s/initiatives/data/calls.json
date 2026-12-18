@@ -1,5 +1,34 @@
 [
  {
+  "id": "01M9JCRDC4S4VQ7J0VEJD26ZMR",
+  "kind": "performance",
+  "kindLabel": "Performance Call",
+  "title": "Peformance Team // Recap",
+  "at": "2026-12-18T17:30:00.000Z",
+  "date": "2026-12-18",
+  "minutes": 10,
+  "speakers": [
+   "Sujal Chitrakar",
+   "Elissa Jabbour",
+   "Youssef",
+   "Dusan Zvekic",
+   "Adarsha Shrestha"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01M9JCRDC4S4VQ7J0VEJD26ZMR",
+  "summary": "The scheduled performance call did not go ahead at its start time because a key attendee was unavailable. The group agreed to reconnect about 10 to 15 minutes later, and no metrics or decisions were discussed in this recording.",
+  "points": [
+   "The call was delayed because a key attendee was unavailable",
+   "Participants were asked to rejoin in 10 to 15 minutes",
+   "Late joiners were told the meeting would resume in about 10 minutes",
+   "No performance numbers or topics were discussed"
+  ],
+  "decisions": [
+   "Postpone the performance call by 10 to 15 minutes",
+   "Reconnect on the same link once the attendee is available"
+  ],
+  "tasksImported": []
+ },
+ {
   "id": "01M9C697NJT49ESVJCMVM9CBE1",
   "kind": "performance",
   "kindLabel": "Performance Call",
