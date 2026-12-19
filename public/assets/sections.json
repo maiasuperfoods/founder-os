@@ -9,7 +9,7 @@
      "blurb": "Tasks, owners and due dates from the Performance Call and Creative Strategy, with each call's recap and transcript.",
      "src": "/s/initiatives/",
      "kind": "Live tasks",
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-18"
     },
     {
      "id": "executive",
@@ -18,7 +18,7 @@
      "src": "/s/executive/",
      "kind": "Live tasks",
      "adminOnly": true,
-     "asOf": "2026-12-16"
+     "asOf": "2026-12-18"
     },
     {
      "id": "wbr",
@@ -28,8 +28,8 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3",
      "liveLabel": "Edit on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-12-18",
-     "through": "2026-12-17"
+     "asOf": "2026-12-19",
+     "through": "2026-12-18"
     },
     {
      "id": "cash",
@@ -40,7 +40,7 @@
      "live": "https://docs.google.com/spreadsheets/d/1nhh26rHhuckvfrJTr6W6gro-V-4PCf2fFfFhnQKH5Io/edit",
      "liveLabel": "Open the Google Sheet",
      "kind": "Model export",
-     "asOf": "2026-12-17"
+     "asOf": "2026-12-19"
     },
     {
      "id": "service",
@@ -51,8 +51,8 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3#service",
      "liveLabel": "Open on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-12-18",
-     "through": "2026-12-17"
+     "asOf": "2026-12-19",
+     "through": "2026-12-18"
     }
    ]
   },
@@ -84,7 +84,7 @@
        "src": "/s/creative/recaps/"
       }
      ],
-     "asOf": "2026-12-18"
+     "asOf": "2026-12-19"
     },
     {
      "id": "competitors",
@@ -131,5 +131,5 @@
    ]
   }
  ],
- "builtAt": "2026-12-18T11:39Z"
+ "builtAt": "2026-12-19T11:39Z"
 }
