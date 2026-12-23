@@ -1,5 +1,97 @@
 [
  {
+  "id": "01MA2JT5MAR12X3H2T7KH48PF4",
+  "kind": "performance",
+  "kindLabel": "Performance Call",
+  "title": "Peformance Team // Recap",
+  "at": "2026-12-23T17:30:00.000Z",
+  "date": "2026-12-23",
+  "minutes": 69,
+  "speakers": [
+   "Dusan Zvekic",
+   "Damian",
+   "Brandon",
+   "Youssef"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01MA2JT5MAR12X3H2T7KH48PF4",
+  "summary": "Hascap ABO testing is too expensive at current CPMs, so Hascap moves to CBO: the main CBO rises from $500 to $1.5K a day, a second CBO opens in another ad account, and new ads enter at a $20 to $25 minimum spend. Cacao keeps ABO testing for another 7 to 14 days, Avia consolidates into one CBO with customer-specific angles, and creative priority will follow performance evidence rather than volume.",
+  "points": [
+   "Pipeline reaffirmed: test in ABO, move winners into CBO by post ID, send losers to a zombie campaign",
+   "Hascap CBO showed lower CPMs and better efficiency than ABO; flooding the CBO with new ads would compete with winners",
+   "Hascap reporting mixes in earlier Cacao buyers because both products share one Shopify store",
+   "The paused KD CBO still shows early winners such as Mother of the Bride",
+   "Avia should test specific mothers' profiles (busy, postpartum, premenopausal) with matching landing pages",
+   "AppLovin got new visual heart and artery videos; reporting cannot break results down by ad set or creative set",
+   "Product-level NC ROAS targets referenced: Hascap about 0.7, Avia about 0.67, Cacao about 0.77",
+   "Fewer, more intentional concepts preferred; competitor scripts and AI analysis should guide iterations of winners"
+  ],
+  "decisions": [
+   "Move Hascap to CBO: raise the main CBO to $1.5K a day and add a second CBO in another account",
+   "Give new CBO ads a $20 to $25 minimum spend and add them in controlled batches",
+   "Keep Cacao ABO testing for 7 to 14 more days before changing its structure",
+   "Consolidate Avia into one CBO with minimum-spend tests of new angles and landing pages",
+   "Use angle-specific product pages for AppLovin angle campaigns",
+   "Strategists must give a reason when asking for priority launches"
+  ],
+  "tasksImported": [
+   {
+    "title": "Restructure Hascap into CBO: raise the main CBO to $1.5K a day and open a second CBO in another ad account",
+    "owner": "Damian",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Add 10 to 15 Hascap test ads to the CBO at a $20 to $25 minimum spend once it stabilises",
+    "owner": "Damian",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Move the early winners from the paused KD CBO, such as Mother of the Bride, into the Hascap CBO",
+    "owner": "Damian",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Test a per-angle AppLovin campaign for blood flow with the new heart and artery videos and its angle page",
+    "owner": "Damian",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Find why AppLovin reporting cannot show results by ad set and creative set, and fix it",
+    "owner": "Brandon",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Test Avia ads and landing pages built for specific mothers: busy, postpartum and premenopausal",
+    "owner": "Brandon",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Compare Cacao ABO against CBO after 7 to 14 more days and decide whether to keep ABO testing",
+    "owner": "Brandon",
+    "due": "2027-01-06"
+   },
+   {
+    "title": "Build an AI creative prioritisation system from ClickUp, Ads Manager and Google Drive data",
+    "owner": "Damian",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Ask creative strategists to give a written reason with every request to prioritise their ads",
+    "owner": "Damian",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Confirm with Brandon how performance targets are judged: NC ROAS and spend, per product or company",
+    "owner": "Youssef",
+    "due": "2026-12-30"
+   },
+   {
+    "title": "Confirm in the Growth channel whether the Friday December 25 call goes ahead",
+    "owner": "Youssef",
+    "due": "2026-12-24"
+   }
+  ]
+ },
+ {
   "id": "01MAHR4D36DTF9D0QWEWWXZAHP",
   "kind": "creative",
   "kindLabel": "Creative Call",
