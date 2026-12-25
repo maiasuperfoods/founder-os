@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-21T11:00:35-05:00",
-  "review": {"ok": true, "through": "2026-12-20", "note": "Exported 9 collections (comments empty); snapshot 2026-12-21, last scorecard week 2026-12-14."},
-  "creative": {"ok": true, "through": "2026-12-21", "note": "Copied from maia-creative-dashboard, links rewritten in 31 pages."},
-  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-18", "changed": false, "note": "Newest sheet unchanged since the last import; 40 weeks, lowest closing cash 629,320 in W40."}
+  "at": "2026-12-25T06:39:22-05:00",
+  "review": {"ok": true, "through": "2026-12-24", "note": "Export of 9 collections (72 documents) from the review page database; snapshot dated 2026-12-25, actuals through 2026-12-24, last scorecard week 2026-12-14; comments collection was empty."},
+  "creative": {"ok": true, "through": "2026-12-24", "note": "Creative dashboard copied, links rewritten in 31 pages, data as of 2026-12-24."},
+  "cashflow": {"ok": true, "sheet": "1atFKcQh_YeSGRwbPY4KGozorFGhvjnl0-xwsNvVa5i8", "edited": "2026-12-18", "changed": false, "note": "Newest Holdco_CashFlow_Model sheet (v2 - Lifetimely cohorts + June targets) still edited 2026-12-18, same as source.json; model not re-imported. 40 weeks, lowest closing cash 629,320 in W40."}
 }
