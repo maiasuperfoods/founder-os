@@ -1,5 +1,150 @@
 [
  {
+  "id": "01MAWHJ6DTPNDXH3T154ETEGXB",
+  "kind": "morning",
+  "kindLabel": "Morning Brief",
+  "title": "Morning Brief",
+  "at": "2026-12-27T20:02:00.000Z",
+  "date": "2026-12-27",
+  "minutes": 75,
+  "speakers": [
+   "Fireflies notes"
+  ],
+  "fireflies": "https://app.fireflies.ai/view/01MAWHJ6DTPNDXH3T154ETEGXB",
+  "summary": "Paid performance is improving: Google and YouTube look more scalable than Meta, Hascap CPMs fell to $650 and $400 and Cacao CPMs to $170 to $200, while spend stays tied to cash flow after a $140 blended NC CPA against an LTV of $209 to $231. Creative moves to structured iteration with an ad-launch scoring tool and QA workflow in ClickUp, Avia shifts to educational, clinical positioning, and astaxanthin joins the Hascap formula. The plan targets $10M a month by May and $30M later in the year, with capital, talent and fulfillment as the constraints and a separate fulfillment company and US holding structure under consideration.",
+  "points": [
+   "Q5 improving; Google and YouTube seen as more scalable than Meta, which still beats AppLovin",
+   "Hascap CPMs down from $1,000 and $800 to $650 and $400; Cacao CPMs down to $170 to $200",
+   "Spend cut from $80K to about $65K a day; Dec 21 blended NC CPA $140 against LTV of $209 to $231",
+   "Ad-launch scoring tool (hook, hold, avatar fit, mechanism, proof, offer, CTA) to be checked against Facebook results",
+   "Avia creative judged not educational enough; VSLs, listicles, educational statics and advertorials were the strongest funnel",
+   "Super Cacao to stay a separate product and funnel centred on high flavanols",
+   "Daily-use positioning and a dedicated retention owner as the LTV levers; new MID, WAP and Loop coming",
+   "Revenue plan reviewed on the cash-flow sheet: $10M by May, $30M a month later; fulfillment modelled at $3.5M a month at that scale",
+   "Media buying seen as not responsive enough to the numbers; Usama from Wire to Scale to support strategy",
+   "Sarvin to move toward project management with Stefan; Stefan offer sent and awaiting Youssef's review",
+   "Hascap kidney and eye-care angles winning; berry comparison and rarity story to go into every angle",
+   "Morning briefs to shift from performance review to execution: direction, hiring, corrective actions"
+  ],
+  "decisions": [
+   "Iterate and scale proven angles with controlled, attributable spend instead of unstructured uploads",
+   "Route every brief through the scoring workflow: above 80 goes straight to editing, lower scores get creative-lead review",
+   "Move Avia to educational, clinical, scientific positioning with top-of-funnel education first",
+   "Add astaxanthin to the Hascap formulation alongside glutathione",
+   "Keep Super Cacao distinct from Cacao and centred on high flavanols and blood flow",
+   "Centralise internal tools on br.renaissancecommerce.com",
+   "Favour a separate fulfillment company, named Scale Supply, and a US holding structure",
+   "Hold the Weekly Business Review the next day"
+  ],
+  "tasksImported": [
+   {
+    "title": "Publish the Grokbot avatar-research workflow",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Centralise the internal tools under br.renaissancecommerce.com",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Build the ClickUp ad-launch scoring workflow",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Compare the ad-scoring evaluations with Facebook results",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Develop the Avia cortisol-education creative direction",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Assign the SEO work for Avia and Maia to the agency",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Share the Avia landing-page discussion and assets",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Visit the New Jersey fulfillment locations",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Evaluate US-based Cacao suppliers",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Add astaxanthin to the Hascap formulation",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Coordinate the updated Hascap packaging",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Begin the WAP payment-processing procedure",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Recruit a dedicated retention owner",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Transition Sarvin toward project-management responsibilities",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Send Stefan the employment offer",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Use the available editors for video production",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Use the fractional CFO for the US corporate structure and capital planning",
+    "owner": "Brandon",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Review the Avia cortisol-control landing page and assets",
+    "owner": "Youssef",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Review the Stefan offer",
+    "owner": "Youssef",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Test the AI-assisted creative strategy on Avia and Cacao ads",
+    "owner": "Youssef",
+    "due": "2027-01-03"
+   },
+   {
+    "title": "Send the creative-strategy charter",
+    "owner": "Youssef",
+    "due": "2027-01-03"
+   }
+  ]
+ },
+ {
   "id": "01M9JCRDCEQEP814WXAD6CNZ9C",
   "kind": "morning",
   "kindLabel": "Morning Brief",

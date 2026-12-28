@@ -18,7 +18,7 @@
      "src": "/s/executive/",
      "kind": "Live tasks",
      "adminOnly": true,
-     "asOf": "2026-12-18"
+     "asOf": "2026-12-27"
     },
     {
      "id": "wbr",
@@ -131,5 +131,5 @@
    ]
   }
  ],
- "builtAt": "2026-12-28T11:40Z"
+ "builtAt": "2026-12-28T16:35Z"
 }
