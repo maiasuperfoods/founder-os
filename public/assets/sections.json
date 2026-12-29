@@ -28,8 +28,8 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3",
      "liveLabel": "Edit on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-12-28",
-     "through": "2026-12-27"
+     "asOf": "2026-12-29",
+     "through": "2026-12-28"
     },
     {
      "id": "cash",
@@ -51,8 +51,8 @@
      "live": "https://claude.ai/artifact/W4fyM4atATdZcfgRNEV7C3#service",
      "liveLabel": "Open on the Claude page",
      "kind": "Snapshot",
-     "asOf": "2026-12-28",
-     "through": "2026-12-27"
+     "asOf": "2026-12-29",
+     "through": "2026-12-28"
     }
    ]
   },
@@ -84,7 +84,7 @@
        "src": "/s/creative/recaps/"
       }
      ],
-     "asOf": "2026-12-27"
+     "asOf": "2026-12-28"
     },
     {
      "id": "competitors",
@@ -131,5 +131,5 @@
    ]
   }
  ],
- "builtAt": "2026-12-28T16:35Z"
+ "builtAt": "2026-12-29T11:39Z"
 }
