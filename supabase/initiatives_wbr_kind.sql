@@ -1,7 +1,6 @@
--- Migration founder_os_initiatives_wbr_kind (NOT YET APPLIED to project joogjxthmtndysxvkyov).
+-- Migration founder_os_initiatives_wbr_kind, applied to project joogjxthmtndysxvkyov on 2026-12-30.
 -- Executive Initiatives also takes the founders' Weekly Business Review call: kind 'wbr'.
--- Apply it in the Supabase SQL editor or with apply_migration before importing a call with --kind wbr;
--- until then os_init_ingest and os_init_save refuse that kind.
+-- Kept here as the record of what it did (the live definition is in the Supabase migrations).
 alter table public.os_init_tasks drop constraint os_init_tasks_kind_check;
 alter table public.os_init_tasks add constraint os_init_tasks_kind_check
   check (kind = any (array['performance'::text, 'creative'::text, 'morning'::text, 'wbr'::text, 'other'::text]));
