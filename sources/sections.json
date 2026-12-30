@@ -13,7 +13,7 @@
     {
      "id": "executive",
      "title": "Executive Initiatives",
-     "blurb": "The founders' Morning Brief: tasks, owners and due dates, each brief's recap and transcript. Founders only.",
+     "blurb": "The founders' Morning Brief and the Weekly Business Review call: tasks, owners and due dates, each call's recap and transcript. Founders only.",
      "src": "/s/executive/",
      "kind": "Live tasks",
      "adminOnly": true

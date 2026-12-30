@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Add one recurring call to an initiatives board:
   Company Initiatives  (--board company, the default): Performance Call, Creative Call -> #growth-performance
-  Executive Initiatives (--board executive): the founders' Morning Brief -> #maia-ambitions
+  Executive Initiatives (--board executive): the founders' Morning Brief and the Weekly Business Review call -> #maia-ambitions
 
 usage:
-  python3 -I tools/initiatives_add.py --id <Fireflies meeting id> --kind performance|creative|morning [--board company|executive] \
+  python3 -I tools/initiatives_add.py --id <Fireflies meeting id> --kind performance|creative|morning|wbr [--board company|executive] \
       --recap recap.json --tasks tasks.json [--share-url URL] [--transcript FILE] [--no-slack]
 
   recap.json  {"summary": "two or three sentences", "points": ["what was discussed", ...], "decisions": ["...", ...]}
@@ -28,11 +28,11 @@ OUTBOX = os.path.join(ROOT, 'sources', 'initiatives', 'outbox')
 STATE = os.path.join(ROOT, 'sources', 'state.json')
 BOARDS = {  # board -> (page folder, Slack channel, state key, kinds)
     'company': ('initiatives', 'C09KUNCFP16', 'initiatives', ('performance', 'creative')),    # #growth-performance
-    'executive': ('executive', 'C092A5TJY6Q', 'executive', ('morning',)),                     # #maia-ambitions (private: invite the bot)
+    'executive': ('executive', 'C092A5TJY6Q', 'executive', ('morning', 'wbr')),               # #maia-ambitions (private: invite the bot)
 }
 NAMES = {'Admin Account': 'Brandon', 'Damian Media Buyer': 'Damian', 'Youssef B': 'Youssef', 'Youssef Bouzaien': 'Youssef',
          'Chitrakar Sujal': 'Sujal Chitrakar', 'Sujal': 'Sujal Chitrakar'}   # Fireflies speaker labels shown under the person's name
-KINDS = {'performance': 'Performance Call', 'creative': 'Creative Call', 'morning': 'Morning Brief'}
+KINDS = {'performance': 'Performance Call', 'creative': 'Creative Call', 'morning': 'Morning Brief', 'wbr': 'Weekly Business Review'}
 ID = re.compile(r'^[0-9A-Z]{20,40}$')
 LINE = re.compile(r'^\[(\d+(?::\d+){1,2}) - [\d:]+\] ([^:]{1,80}): (.*)$')
 

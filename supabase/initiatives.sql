@@ -13,3 +13,6 @@
 -- call import's reasoning across all calls; a person's choice is marked 'Set by <name>' and the import leaves it alone),
 -- dismissed_at for removing items that are not real to-dos (os_init_dismiss, members and share-link holders, undoable),
 -- and os_init_prioritise(board, [{id, priority, why}]) for the import to re-rank a board's open tasks after each call.
+
+-- founder_os_initiatives_wbr_kind: kind 'wbr' (the founders' Weekly Business Review call, Executive board) added to the
+-- os_init_tasks kind check and to the kinds os_init_save accepts, beside performance, creative, morning and other.
