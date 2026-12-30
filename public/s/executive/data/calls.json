@@ -1,5 +1,172 @@
 [
  {
+  "id": "WBR20261228",
+  "kind": "wbr",
+  "kindLabel": "Weekly Business Review",
+  "title": "Weekly Business Review",
+  "at": "2026-12-28T16:00:00Z",
+  "date": "2026-12-28",
+  "minutes": 82,
+  "speakers": [
+   "Sarvind Rankawat",
+   "Youssef",
+   "Brandon"
+  ],
+  "fireflies": null,
+  "notes": true,
+  "summary": "Supply chain is the week's pressure point: Chinese New Year orders go in this week because factories may close one to two weeks before February 13, and the 120-gram bag changeover missed January 1 because no bags reached Teamwork, so 200-gram pouches stay on sale until a confirmed date. Fulfillment moves toward Best Fulfill against Ecom Flow pricing with worldwide shipping targeted for February 1, while marketing splits weight-loss testing into its own CBO, tests a more clinical Avia product page and fights 400 to 780 CPMs on Hascap. Hiring centres on a landing-page and CRO hire and a senior creative strategist, finance gets read-only ERP access for cash-flow and P&L work, and the cacao formula drops mulberry leaf in favour of daily longevity positioning.",
+  "points": [
+   "Chinese New Year inventory orders must be placed this week or early next; Sarvind leads from the inventory forecast",
+   "120-gram transition missed January 1: no bags at Teamwork; called a major supply-chain error; 200-gram pouches remain on sale",
+   "Best Fulfill versus Ecom Flow on pricing and delivery data; cacao, Hascap and upsells to Best Fulfill for worldwide fulfillment by February 1",
+   "Hascap CPMs of 780 on one day and 400 on the general campaign are the main constraint on scaling",
+   "Avia: about 80 ads waiting, testing too slow; weight-loss CBO for quiz, listicle and congruent product pages, general CBO kept separate",
+   "Hires: the landing-page and CRO candidate, a senior creative strategist closer to full-time than fractional, and a review of the recruiting pipeline",
+   "Northbeam demo booked because Meta and Triple Whale attribution do not align",
+   "Cacao formulation: remove mulberry leaf extract, consider NMN, NAD, magnesium glycinate or glycine; sticks versus bag decided after the formula"
+  ],
+  "decisions": [
+   "Place Chinese New Year orders this week; bamboo jar and spoon approved to order at about 30 cents or less",
+   "Keep selling 200-gram pouches until Sarvind confirms a 120-gram date backed by inventory at the 3PL",
+   "Sarvind may approve sensible inventory payments under 50,000; packaging payments get a financial-controller workflow",
+   "Read-only MCP access to the ERP (invoices, amounts owed) first; no payment approvals or purchase-order edits in scope",
+   "Separate weight-loss CBO; A/B test the clinical Avia product page against the current pages",
+   "Move forward with the landing-page and CRO candidate; add a Hires section to Executive Initiatives"
+  ],
+  "tasksImported": [
+   {
+    "title": "Place the Chinese New Year inventory orders from the required-order list and inventory forecast",
+    "owner": "Sarvind",
+    "due": "2027-01-02"
+   },
+   {
+    "title": "Send 120-gram bags to Teamwork",
+    "owner": "Sarvind",
+    "due": "2027-01-04"
+   },
+   {
+    "title": "Confirm the 120-gram bag shipping date after checking production and inventory timing",
+    "owner": "Sarvind",
+    "due": "2027-01-02"
+   },
+   {
+    "title": "Confirm 200-gram pouch inventory",
+    "owner": "Sarvind",
+    "due": "2027-01-02"
+   },
+   {
+    "title": "Share the Best Fulfill tracking sheet",
+    "owner": "Sarvind",
+    "due": "2027-01-02"
+   },
+   {
+    "title": "Configure read-only MCP access to the ERP: invoices, amounts owed, related records",
+    "owner": "Sarvind",
+    "due": "2027-01-04"
+   },
+   {
+    "title": "Set up the financial-controller workflow for packaging and smaller inventory payments",
+    "owner": "Sarvind",
+    "due": "2027-01-08"
+   },
+   {
+    "title": "Coordinate Hascap inventory movement to Best Fulfill",
+    "owner": "Sarvind",
+    "due": "2027-01-15"
+   },
+   {
+    "title": "Distribute the revised cacao formulation to the manufacturers under discussion",
+    "owner": "Sarvind",
+    "due": "2027-01-11"
+   },
+   {
+    "title": "Place the accessory orders: bamboo jar and bamboo spoon",
+    "owner": "Sarvind",
+    "due": "2027-01-04"
+   },
+   {
+    "title": "Simplify the bubble-mailer design to plain MAIA Superfoods branding",
+    "owner": "Sarvind",
+    "due": "2027-01-11"
+   },
+   {
+    "title": "Ask Chris which cacao sample corresponds to each option",
+    "owner": "Sarvind",
+    "due": "2027-01-02"
+   },
+   {
+    "title": "Prepare and send the doctor outreach emails",
+    "owner": "Sarvind",
+    "due": "2027-01-08"
+   },
+   {
+    "title": "Launch the weight-loss CBO: quiz, listicle and congruent product-page funnels",
+    "owner": "Youssef",
+    "due": "2027-01-04"
+   },
+   {
+    "title": "Edit and A/B test the Avia product page, including the clinical variant",
+    "owner": "Youssef",
+    "due": "2027-01-04"
+   },
+   {
+    "title": "Interview the landing-page and CRO candidate",
+    "owner": "Youssef",
+    "due": "2027-01-08"
+   },
+   {
+    "title": "Review the recruiting pipeline: head of growth, media buying and strategist candidates",
+    "owner": "Youssef",
+    "due": "2027-01-08"
+   },
+   {
+    "title": "Add video-editor rankings and KPIs to the creative dashboard",
+    "owner": "Youssef",
+    "due": "2027-01-11"
+   },
+   {
+    "title": "Create a Hires section in Executive Initiatives",
+    "owner": "Youssef",
+    "due": "2027-01-08"
+   },
+   {
+    "title": "Give feedback on Stefan's offer",
+    "owner": "Youssef",
+    "due": "2027-01-02"
+   },
+   {
+    "title": "Evaluate Northbeam after the demo",
+    "owner": "Brandon",
+    "due": "2027-01-02"
+   },
+   {
+    "title": "Analyse the Best Fulfill pricing sheet against Ecom Flow",
+    "owner": "Brandon",
+    "due": "2027-01-04"
+   },
+   {
+    "title": "Revise the cacao formulation: drop mulberry leaf, weigh NMN, NAD, magnesium glycinate or glycine",
+    "owner": "Brandon",
+    "due": "2027-01-08"
+   },
+   {
+    "title": "Test Avia product-page variants",
+    "owner": "Brandon",
+    "due": "2027-01-08"
+   },
+   {
+    "title": "Review the cacao samples from Chris",
+    "owner": "Brandon",
+    "due": "2027-01-04"
+   },
+   {
+    "title": "Complete Zamp and Highbeam onboarding",
+    "owner": "Brandon",
+    "due": "2027-01-04"
+   }
+  ]
+ },
+ {
   "id": "01MAWHJ6DTPNDXH3T154ETEGXB",
   "kind": "morning",
   "kindLabel": "Morning Brief",

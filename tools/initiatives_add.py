@@ -5,13 +5,18 @@
 
 usage:
   python3 -I tools/initiatives_add.py --id <Fireflies meeting id> --kind performance|creative|morning|wbr [--board company|executive] \
-      --recap recap.json --tasks tasks.json [--share-url URL] [--transcript FILE] [--no-slack]
+      --recap recap.json --tasks tasks.json [--share-url URL] [--transcript FILE | --notes FILE --date YYYY-MM-DDTHH:MM] [--no-slack]
 
   recap.json  {"summary": "two or three sentences", "points": ["what was discussed", ...], "decisions": ["...", ...]}
   tasks.json  [{"title": "...", "owner": "First Last", "due": "YYYY-MM-DD"}, ...]  (the list given to os_init_ingest)
   --transcript  a file holding the fireflies_get_transcript result. Without it, the script looks for that
                 result in this machine's Claude session files (~/.claude/projects), the way the review's
                 helper scripts do, so the transcript never has to be retyped.
+  --notes       instead of a transcript: a Fireflies notes export (the .docx turned into text with
+                `pandoc notes.docx -t plain --wrap=none`), when the meeting itself is not in Fireflies.
+                The notes outline is stored in place of the transcript and the page says "notes". The id is
+                then any 8 to 40 capitals and digits, such as WBR20261228, and --date is the meeting's start
+                in America/Toronto; --minutes overrides the length read from the notes' last timestamp.
 
 Writes (and nothing else):
   public/s/<initiatives|executive>/data/calls/<id>.json   the call: recap, tasks as imported, and the full transcript
@@ -34,6 +39,8 @@ NAMES = {'Admin Account': 'Brandon', 'Damian Media Buyer': 'Damian', 'Youssef B'
          'Chitrakar Sujal': 'Sujal Chitrakar', 'Sujal': 'Sujal Chitrakar'}   # Fireflies speaker labels shown under the person's name
 KINDS = {'performance': 'Performance Call', 'creative': 'Creative Call', 'morning': 'Morning Brief', 'wbr': 'Weekly Business Review'}
 ID = re.compile(r'^[0-9A-Z]{20,40}$')
+NOTES_ID = re.compile(r'^[0-9A-Z]{8,40}$')
+TS = re.compile(r'\s*\((\d{1,2}:\d{2}(?::\d{2})?)\)\s*$')
 LINE = re.compile(r'^\[(\d+(?::\d+){1,2}) - [\d:]+\] ([^:]{1,80}): (.*)$')
 
 
@@ -103,6 +110,40 @@ def parse(text):
     return meta, sent
 
 
+def parse_notes(text):
+    """A Fireflies notes export as plain text: section headings, bullets ending in (mm:ss), indented sub-bullets.
+    Everything before the "Notes" heading (title, date, general summary) is skipped; the footer table ends it.
+    Returns (title, lines) with lines shaped like transcript lines: [seconds, section, text]."""
+    lines, section, secs, body, actions = [], 'Notes', 0, False, False
+    title = next((ln.strip() for ln in text.split('\n') if ln.strip()), '')
+    for raw in text.split('\n'):
+        ln = raw.rstrip()
+        if not ln.strip():
+            continue
+        if not body:
+            body = ln.strip() == 'Notes'
+            continue
+        if ln.startswith('+--') or ln.startswith('|'):
+            break
+        m = re.match(r'^(\s*)-\s+(.*)$', ln)
+        if not m:
+            head = ln.strip()
+            if head == 'Action items':
+                actions, section = True, head
+            else:
+                section = ('Action items, ' + NAMES.get(head, head)) if actions else head
+            continue
+        text_ = m.group(2).strip()
+        t = TS.search(text_)
+        if t:
+            parts = [int(p) for p in t.group(1).split(':')]
+            secs = parts[0] * 60 + parts[1] if len(parts) == 2 else parts[0] * 3600 + parts[1] * 60 + parts[2]
+            text_ = text_[:t.start()].strip()
+        if text_:
+            lines.append([secs, section, text_])
+    return title, lines
+
+
 def fmt_due(d):
     try:
         x = datetime.date.fromisoformat(d)
@@ -116,22 +157,35 @@ def main():
     ap.add_argument('--id', required=True); ap.add_argument('--kind', required=True, choices=sorted(KINDS))
     ap.add_argument('--recap', required=True); ap.add_argument('--tasks', required=True)
     ap.add_argument('--share-url'); ap.add_argument('--transcript'); ap.add_argument('--no-slack', action='store_true')
+    ap.add_argument('--notes'); ap.add_argument('--date'); ap.add_argument('--minutes', type=int)
     ap.add_argument('--board', default='company', choices=sorted(BOARDS))
     a = ap.parse_args()
     folder, channel, state_key, kinds = BOARDS[a.board]
     if a.kind not in kinds:
         sys.exit('kind %s does not belong on the %s board' % (a.kind, a.board))
     DATA = os.path.join(ROOT, 'public', 's', folder, 'data')
-    if not ID.match(a.id):
-        sys.exit('not a Fireflies meeting id: ' + a.id)
-    text = open(a.transcript, encoding='utf8').read() if a.transcript else find_transcript(a.id)
-    if a.transcript and text.lstrip().startswith('['):
-        text = next(s for s in strings(json.loads(text)) if s.startswith('Id: '))
-    if not text:
-        sys.exit('no fireflies_get_transcript result for %s was found in this session; fetch it first' % a.id)
-    meta, sent = parse(text)
-    if len(sent) < 20:
-        sys.exit('only %d transcript lines were read; stopping' % len(sent))
+    if a.notes:
+        if not NOTES_ID.match(a.id):
+            sys.exit('with --notes the id is 8 to 40 capitals and digits, such as WBR20261228: ' + a.id)
+        if not a.date:
+            sys.exit('--notes needs --date, the meeting start in America/Toronto, such as 2026-12-28T11:00')
+        title, sent = parse_notes(open(a.notes, encoding='utf8').read())
+        start = datetime.datetime.fromisoformat(a.date).replace(tzinfo=ZoneInfo('America/Toronto'))
+        meta = {'Title': title or KINDS[a.kind], 'DateString': start.astimezone(datetime.timezone.utc).isoformat().replace('+00:00', 'Z'),
+                'Duration': a.minutes if a.minutes else (max(s[0] for s in sent) + 59) // 60 if sent else 0}
+        if len(sent) < 20:
+            sys.exit('only %d note lines were read; stopping' % len(sent))
+    else:
+        if not ID.match(a.id):
+            sys.exit('not a Fireflies meeting id: ' + a.id)
+        text = open(a.transcript, encoding='utf8').read() if a.transcript else find_transcript(a.id)
+        if a.transcript and text.lstrip().startswith('['):
+            text = next(s for s in strings(json.loads(text)) if s.startswith('Id: '))
+        if not text:
+            sys.exit('no fireflies_get_transcript result for %s was found in this session; fetch it first' % a.id)
+        meta, sent = parse(text)
+        if len(sent) < 20:
+            sys.exit('only %d transcript lines were read; stopping' % len(sent))
     recap = json.load(open(a.recap, encoding='utf8'))
     tasks = json.load(open(a.tasks, encoding='utf8'))
     if not isinstance(recap.get('summary'), str) or not isinstance(tasks, list):
@@ -141,12 +195,13 @@ def main():
     local = dt.astimezone(ZoneInfo('America/Toronto')) if dt else None
     speakers = []
     for s in sent:
-        if s[1] not in speakers: speakers.append(s[1])
+        who = s[1][len('Action items, '):] if a.notes and s[1].startswith('Action items, ') else (None if a.notes else s[1])
+        if who and who not in speakers: speakers.append(who)
     call = {
         'id': a.id, 'kind': a.kind, 'kindLabel': KINDS[a.kind], 'title': meta.get('Title', KINDS[a.kind]),
         'at': when, 'date': local.date().isoformat() if local else None,
         'minutes': round(float(meta.get('Duration', 0) or 0)), 'speakers': speakers,
-        'fireflies': 'https://app.fireflies.ai/view/' + a.id,
+        'fireflies': None if a.notes else 'https://app.fireflies.ai/view/' + a.id, 'notes': bool(a.notes),
         'summary': recap['summary'].strip(), 'points': [p for p in recap.get('points', []) if p],
         'decisions': [p for p in recap.get('decisions', []) if p],
         'tasksImported': [{'title': t.get('title', ''), 'owner': t.get('owner', ''), 'due': t.get('due') or None} for t in tasks],
@@ -178,8 +233,8 @@ def main():
             lines += ['', '[Open the tasks and the full transcript](%s#call-%s)' % (a.share_url, a.id)]
         os.makedirs(OUTBOX, exist_ok=True)
         json.dump({'channel': channel, 'text': '\n'.join(lines)}, open(os.path.join(OUTBOX, a.id + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-    print('imported %s: %s %s, %d min, %d transcript lines, %d speakers, %d tasks%s' % (
-        a.id, KINDS[a.kind], call['date'], call['minutes'], len(sent), len(speakers), len(tasks), '' if a.no_slack else ', Slack recap queued'))
+    print('imported %s: %s %s, %d min, %d %s lines, %d speakers, %d tasks%s' % (
+        a.id, KINDS[a.kind], call['date'], call['minutes'], len(sent), 'note' if a.notes else 'transcript', len(speakers), len(tasks), '' if a.no_slack else ', Slack recap queued'))
 
 
 if __name__ == '__main__':

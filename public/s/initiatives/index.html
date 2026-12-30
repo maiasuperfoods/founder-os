@@ -324,7 +324,7 @@ article.call.hit{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
     if (!list.length) { box.append(el('div', 'No calls yet.', 'panel empty')); return; }
     list.forEach((c) => {
       const art = el('article', null, 'call'); art.id = 'call-' + c.id;
-      const meta = el('div', null, 'meta'); meta.append(el('span', KIND[c.kind] || c.kindLabel, 'chip plain'), el('span', fd(c.date, true)), el('span', c.minutes + ' min'), el('span', c.speakers.length + ' speakers'));
+      const meta = el('div', null, 'meta'); meta.append(el('span', KIND[c.kind] || c.kindLabel, 'chip plain'), el('span', fd(c.date, true)), el('span', c.minutes + ' min'), el('span', c.speakers.length + (c.notes ? ' people' : ' speakers')));
       art.append(meta, el('h3', c.title), el('p', c.summary, 'sum'));
       const cols = el('div', null, 'cols');
       [['Discussed', c.points], ['Decided', c.decisions]].forEach(([h, items]) => { if (!items || !items.length) return; const d = el('div'); d.append(el('h4', h)); const ul = el('ul'); items.forEach((x) => ul.append(el('li', x))); d.append(ul); cols.append(d); });
@@ -335,9 +335,10 @@ article.call.hit{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
         const ul = el('ul'); mine.forEach((t) => { const li = el('li', t.title + ' '); li.append(el('span', '— ' + (t.owner || 'no owner') + ' · ' + t.progress)); ul.append(li); }); d.append(ul); art.append(d);
       }
       const acts = el('div', null, 'acts');
-      const tb = el('button', 'Read the transcript', 'btn'); tb.type = 'button'; tb.setAttribute('aria-expanded', 'false');
-      const ff = el('a', 'Open in Fireflies', 'btn quiet'); ff.href = c.fireflies; ff.target = '_blank'; ff.rel = 'noopener';
-      acts.append(tb, ff); art.append(acts);
+      const tb = el('button', 'Read the ' + (c.notes ? 'notes' : 'transcript'), 'btn'); tb.type = 'button'; tb.setAttribute('aria-expanded', 'false');
+      acts.append(tb);
+      if (c.fireflies) { const ff = el('a', 'Open in Fireflies', 'btn quiet'); ff.href = c.fireflies; ff.target = '_blank'; ff.rel = 'noopener'; acts.append(ff); }
+      art.append(acts);
       tb.addEventListener('click', () => toggleTx(art, c, tb));
       box.append(art);
       if (keep.has(art.id)) toggleTx(art, c, tb);
@@ -346,13 +347,13 @@ article.call.hit{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
 
   const cache = {};
   async function toggleTx(art, c, btn){
-    const open = art.querySelector('.tx');
-    if (open) { open.remove(); art.classList.remove('open'); btn.textContent = 'Read the transcript'; btn.setAttribute('aria-expanded', 'false'); return; }
-    art.classList.add('open'); btn.textContent = 'Hide the transcript'; btn.setAttribute('aria-expanded', 'true');
-    const box = el('div', null, 'tx'); box.append(el('p', 'Loading the transcript.', 'muted small')); art.append(box);
+    const open = art.querySelector('.tx'), what = c.notes ? 'notes' : 'transcript';
+    if (open) { open.remove(); art.classList.remove('open'); btn.textContent = 'Read the ' + what; btn.setAttribute('aria-expanded', 'false'); return; }
+    art.classList.add('open'); btn.textContent = 'Hide the ' + what; btn.setAttribute('aria-expanded', 'true');
+    const box = el('div', null, 'tx'); box.append(el('p', 'Loading the ' + what + '.', 'muted small')); art.append(box);
     try { cache[c.id] = cache[c.id] || await (await fetch('data/calls/' + c.id + '.json', {credentials: 'same-origin'})).json(); }
-    catch (e) { box.replaceChildren(el('p', 'The transcript could not be loaded.', 'muted small')); return; }
-    const q = Object.assign(document.createElement('input'), {type: 'search', placeholder: 'Find in the transcript'}); q.setAttribute('aria-label', 'Find in the transcript');
+    catch (e) { box.replaceChildren(el('p', 'The ' + what + ' could not be loaded.', 'muted small')); return; }
+    const q = Object.assign(document.createElement('input'), {type: 'search', placeholder: 'Find in the ' + what}); q.setAttribute('aria-label', 'Find in the ' + what);
     const ol = el('ol'), count = el('p', '', 'muted small');
     const draw = () => {
       const s = q.value.trim().toLowerCase(); ol.replaceChildren(); let n = 0;
