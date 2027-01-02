@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-31T06:40:29-05:00",
-  "review": {"ok": true, "through": "2026-12-30", "note": "Review page database exported (meta, weeks, actuals, inventory, strategists, cs, plan, items, settings; comments empty) via db_list and converted to per-document files; snapshot 2026-12-31, actuals through 2026-12-30, last scorecard week 2026-12-21."},
-  "creative": {"ok": true, "through": "2026-12-30", "note": "Creative dashboard copied, links rewritten in 31 pages, data as of 2026-12-30."},
+  "at": "2027-01-02T06:39:41-05:00",
+  "review": {"ok": true, "through": "2027-01-01", "note": "Review page database exported (meta, weeks, actuals, inventory, strategists, cs, plan, items, settings; comments empty) via db_list as files and converted to per-document JSON; snapshot 2027-01-02, actuals through 2027-01-01, last scorecard week 2026-12-21."},
+  "creative": {"ok": true, "through": "2027-01-01", "note": "Creative dashboard copied, links rewritten in 31 pages, data as of 2027-01-01."},
   "cashflow": {"ok": true, "sheet": "1Do558AcvRz42SQB-93scsRWCc9HPz5dE98R6efwBEMU", "edited": "2026-12-27", "changed": false, "note": "Newest sheet 'Holdco_CashFlow_Model v3 - to Dec 2027, no borrowing' last edited 2026-12-27 matches sources/cashflow/source.json, so the model was not re-imported; 66 weeks, lowest closing cash 321,648 in W53. add_repo tool was unavailable this run; clones worked without it."}
 }
